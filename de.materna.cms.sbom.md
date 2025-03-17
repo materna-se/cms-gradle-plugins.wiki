@@ -1,0 +1,1 @@
+This plugin adds sbom generation support based on the CycloneDX gradle plugin.
