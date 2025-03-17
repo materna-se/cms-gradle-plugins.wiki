@@ -1,0 +1,1 @@
+This utility plugin add the jvm-test-suite "integrationTest" to the project.
