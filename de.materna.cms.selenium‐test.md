@@ -1,0 +1,1 @@
+This plugins adds Selenium support to integration tests based on the `de.materna.cms.integration-test` plugin
