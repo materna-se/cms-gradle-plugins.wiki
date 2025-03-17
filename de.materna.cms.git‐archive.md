@@ -1,0 +1,1 @@
+This utility plugin adds a `gitArchive` Task which builds a source-code distribution using the `git archive` command.
