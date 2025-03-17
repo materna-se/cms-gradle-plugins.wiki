@@ -1,5 +1,3 @@
-# `de.materna.cms.component`
-
 This is the most important plugin for building cms components.
 
 It can be used in conjunction with Gradles `application` or `war` plugin.
