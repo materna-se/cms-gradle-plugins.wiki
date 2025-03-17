@@ -1,5 +1,3 @@
-# `de.materna.cms.component-bundle`
-
 This plugin can be used to bundle multiple components into one component-bundle which can then be published.
 
 The common use-case is to publish one component-bundle per customer for easier distribution.
