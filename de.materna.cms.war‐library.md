@@ -1,5 +1,3 @@
-# `de.materna.cms.war-library`
-
 Ths plugin is a `war` variant for Gradles own `java-library` plugin.
 
 It adds a `providedApi` configuration.
