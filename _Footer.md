@@ -1,1 +1,1 @@
-Materna Information & Communcations SE
+© Materna Information & Communcations SE
